@@ -10,7 +10,9 @@ function setSettings(s, input) {
     if (s.settings === null) param.value = value;
     else smooth(param, value, s.ctx);
   };
-  gain(s.volume.gain, v.volume / 100);
+  // Até 100% o volume é controlado pelo Spotify. Aqui entra apenas o excedente.
+  // Evita multiplicar duas vezes um ajuste de 80% (que causaria 64%).
+  gain(s.volume.gain, Math.max(1, v.volume / 100));
   gain(s.preamp.gain, 10 ** (v.preamp / 20));
   gain(s.bass.gain, effectsOn ? v.bass : 0);
   gain(s.treble.gain, effectsOn ? v.treble : 0);

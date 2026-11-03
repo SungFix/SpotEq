@@ -371,3 +371,16 @@ html:has(.sidepanel-body.floating-mp3-theme)::-webkit-scrollbar,
 .capture-disconnect:hover:not(:disabled) {color:#f2f4f3;text-decoration:underline;}
 .capture-disconnect[hidden] {display:none!important;}
 .capture-disconnect:focus-visible {outline:2px solid #edf1f3;outline-offset:2px;}
+
+
+/* 13.8: espectro inativo não mostra a barra de pontos quebrada. */
+.sidepanel-body .visualizer.is-idle {
+  display:flex; align-items:center;justify-content:center;
+  min-height:30px; border-top:1px solid #343b41;
+}
+.sidepanel-body .visualizer.is-idle i { display:none!important; }
+.sidepanel-body .visualizer.is-idle::after {
+  content:'VISUALIZADOR DISPONÍVEL AO ATIVAR';
+  color:#929ca2; font:700 8px ui-sans-serif,system-ui,Arial,sans-serif;
+  letter-spacing:1px;text-align:center;
+}

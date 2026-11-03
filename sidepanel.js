@@ -13,6 +13,7 @@
   let captureBusy = false;
   let originalTabId = null;
   let activationRequired = false;
+  let spotifyVolumeTimer = null;
   const floatingMode = new URLSearchParams(location.search).get('floating') === '1';
   if (floatingMode) document.body.classList.add('floating-mp3-theme');
   const notice = (msg, bad = false) => { $('side-notice').textContent = msg; $('side-notice').classList.toggle('error', bad); };
@@ -70,16 +71,28 @@
     if (namedPreset !== 'manual' && !namedPreset.startsWith('custom:') && namedPreset !== preset) namedPreset = 'manual';
     fillPresets();
   }
-  function onSettingsChange() {
+  // Alinha o volume real do Spotify ao ajuste da extensão (0–100%).
+  // O excedente acima de 100% é aplicado exclusivamente pelo Web Audio.
+  function syncSpotifyVolume() {
+    clearTimeout(spotifyVolumeTimer);
+    spotifyVolumeTimer = setTimeout(async () => {
+      if (!spotifyId) return;
+      const res = await UI.command(spotifyId, 'VOLUME', { fraction: Math.min(settings.volume, 100) / 100 });
+      if (!res?.ok) notice('O Spotify não confirmou o volume. Abra uma música e tente novamente.', true);
+    }, 70);
+  }
+  function onSettingsChange({volumeChanged=false}={}) {
+
     settings = Pulse.normalize(settings);
     changing = true;
     paint();
+    if (volumeChanged) syncSpotifyVolume();
     void worker('UPDATE', { settings }).catch(() => {}); // mudanças em tempo real no DSP
     clearTimeout(writingTimer);
     writingTimer = setTimeout(() => { void chrome.storage.local.set({ pulseSettings: settings }); changing = false; }, 130);
   }
   for (const key of ['volume','bass','treble','preamp','balance']) {
-    $(key).addEventListener('input', () => { settings[key] = Number($(key).value); onSettingsChange(); });
+    $(key).addEventListener('input', () => { settings[key] = Number($(key).value); onSettingsChange({volumeChanged:key==='volume'}); });
   }
   for (const key of ['enabled','limiter']) {
     $(key).addEventListener('change', () => { settings[key] = $(key).checked; onSettingsChange(); });
@@ -88,9 +101,9 @@
     namedPreset = $('preset').value;
     if (namedPreset in Pulse.presets) settings = Pulse.presetSettings(namedPreset, settings);
     else if (namedPreset.startsWith('custom:')) settings = Pulse.normalize(custom[namedPreset.slice(7)]);
-    onSettingsChange();
+    onSettingsChange({volumeChanged:true});
   });
-  $('reset-all').addEventListener('click', () => { namedPreset = 'flat'; settings = Pulse.normalize(); onSettingsChange(); notice('Controles redefinidos para o padrão.'); });
+  $('reset-all').addEventListener('click', () => { namedPreset = 'flat'; settings = Pulse.normalize(); onSettingsChange({volumeChanged:true}); notice('Controles redefinidos para o padrão.'); });
   $('save-preset').addEventListener('click', async () => {
     const name = window.prompt('Nome do novo perfil (máximo 32 caracteres):');
     if (name === null) return;
@@ -127,6 +140,7 @@
     } catch (e) { notice(`Não foi possível abrir a aba do Spotify: ${e.message}`, true); }
   });
   function drawCapture() {
+    $('visualizer').classList.toggle('is-idle', !capture.active);
     $('side-led').classList.toggle('on', !!capture.active);
     $('side-state').textContent = capture.active ? 'EQUALIZADOR ATIVO' :
       capture.ready ? 'CONEXÃO PRONTA · SEM EFEITOS' :
@@ -200,10 +214,7 @@
     finally { captureBusy = false; drawCapture(); }
   });
   async function updateBars() {
-    if (!capture.active) {
-      for (const node of $('visualizer').children) node.style.height = '3px';
-      return;
-    }
+    if (!capture.active) return;
     const result = await worker('SPECTRUM');
     if (!result.ok || !result.values) return;
     const nodes = $('visualizer').children;
@@ -211,6 +222,7 @@
   }
   async function init() {
     buildBands();
+    $('visualizer').classList.add('is-idle');
     try {
       const store = await chrome.storage.local.get(['pulseSettings','pulseCustomPresets']);
       settings = Pulse.normalize(store.pulseSettings);
@@ -218,6 +230,16 @@
       custom = raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
       paint();
       await refreshAudio(); await refreshSpotify();
+      // Na primeira instalação sem preferências, adote o volume real do Spotify.
+      // Com preferências salvas, a interface já usa o valor persistido.
+      if (!store.pulseSettings || store.pulseSettings.volume == null) {
+        const status = await UI.command(spotifyId,'STATUS');
+        if (status?.ok && Number.isFinite(status.volume)) {
+          settings.volume = Math.max(0,Math.min(100,Math.round(status.volume)));
+          paint();
+          await chrome.storage.local.set({pulseSettings:settings});
+        }
+      }
       if (!capture.ready) {
         const auth = await worker('AUTH_STATUS');
         if (auth?.ok && auth.pending?.tabId === spotifyId) {

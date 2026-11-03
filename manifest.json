@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Pulse EQ — Player & Equalizador",
   "short_name": "Pulse EQ",
-  "version": "13.7.0",
-  "description": "Player, biblioteca e equalizador Spotify Web com conexão local preparada uma vez por sessão, Ativar/Desativar instantâneos e desligamento explícito da captura.",
+  "version": "13.8.0",
+  "description": "Player e equalizador Spotify Web com volume sincronizado e indicador vermelho de amplificação acima de 100%.",
   "minimum_chrome_version": "116",
   "permissions": [
     "tabs",

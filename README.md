@@ -2,11 +2,11 @@
 
 Extensão gratuita e independente para **Brave** e navegadores baseados em Chromium que permite controlar o **Spotify Web** por um player flutuante e personalizar seu áudio com equalizador.
 
-> **Versão:** 13.7.0 (beta). Projeto independente, não afiliado, patrocinado ou aprovado pelo Spotify nem pelo Brave.
+> **Versão:** 13.8.0 (beta). Projeto independente, não afiliado, patrocinado ou aprovado pelo Spotify nem pelo Brave.
 
 ## Recursos
 
-- Player flutuante com capa, título, artista, play/pausa, anterior/próxima, tempo e volume.
+- Player flutuante com capa, título, artista, play/pausa, anterior/próxima, tempo e volume sincronizado com o equalizador.
 - Equalizador de 10 bandas, Bass Boost, agudos, pré-amplificador, balanço e limitador.
 - Painéis expansíveis com rolagem invisível, tema grafite e perfis personalizáveis.
 - Biblioteca, itens recentes e busca por músicas, álbuns e playlists disponibilizados no Spotify Web.
@@ -25,6 +25,12 @@ Extensão gratuita e independente para **Brave** e navegadores baseados em Chrom
 7. Depois, use o player flutuante e abra o equalizador pelo botão correspondente.
 
 Para atualizar sem perder os perfis locais, substitua os arquivos da pasta instalada e clique em **Recarregar** em `brave://extensions`. Se instalar outra cópia em vez de atualizar, as preferências podem ficar separadas.
+
+## Volume compartilhado
+
+Player e equalizador apresentam a mesma porcentagem. A opção **Volume geral** é compartilhada pelos dois. De **0 a 100%**, o ajuste controla o volume do Spotify Web, evitando atenuação dupla. De **101 a 300%**, o Spotify fica em 100% e o ganho adicional só é aplicado quando a captura e o equalizador estão ativos. Nesse caso, o controle do player fica **vermelho**, com trilho cheio e porcentagem real; pelo player só é possível diminuir até 100%, e para aumentar novamente é necessário usar o equalizador. Volume acima de 100% pode provocar distorção ou dano auditivo.
+
+O visualizador de espectro mostra um aviso discreto enquanto o processamento está desligado, em vez de barras paradas.
 
 ## Como funciona o áudio
 

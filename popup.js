@@ -6,6 +6,12 @@
   let capture = {active:false,tabId:null};
   let draggingSeek = false;
   let draggingVolume = false;
+  let desiredVolume = 100;
+  let volumeLastTouched = 0;
+  let volumeSaveChain = Promise.resolve();
+  let spotifyVolumeSyncPending = false;
+  let dragVolumeTimer = null;
+
   let currentWindowId = null;
   let trackRefreshBusy = false;
   let lastSync = null;
@@ -37,6 +43,36 @@
     $('play-pause').setAttribute('aria-label', playing ? 'Pausar' : 'Reproduzir');
     $('play-pause').title = playing ? 'Pausar' : 'Reproduzir';
   }
+  function renderVolume() {
+    const level = Math.max(0, Math.min(300, Math.round(desiredVolume)));
+    const slider = $('spotify-volume');
+    const shown = Math.min(100, level);
+    slider.value = String(shown);
+    $('spotify-volume-label').textContent = `${level}%`;
+    $('spotify-volume-label').title = level > 100 ? `${level}% · amplificação pelo equalizador` : `${level}% · volume do Spotify`;
+    document.querySelector('.mp3-bottom')?.classList.toggle('volume-over-limit', level > 100);
+    UI.setRangeBackground(slider);
+  }
+  function persistVolume(level, {syncSpotify=true}={}) {
+    desiredVolume = Math.max(0,Math.min(300,Math.round(level)));
+    volumeLastTouched = Date.now();
+    renderVolume();
+    const requestedLevel=desiredVolume;
+    // Atualização serializada impede que movimentos rápidos revertam o valor.
+    volumeSaveChain = volumeSaveChain.catch(() => {}).then(async () => {
+      const store = await chrome.storage.local.get('pulseSettings');
+      const next = Pulse.normalize({...store.pulseSettings, volume:requestedLevel});
+      await chrome.storage.local.set({pulseSettings:next});
+      await worker('UPDATE',{settings:next});
+      if (syncSpotify && spotifyId) {
+        spotifyVolumeSyncPending = true;
+        const result = await UI.command(spotifyId,'VOLUME',{fraction:Math.min(100,requestedLevel)/100});
+        spotifyVolumeSyncPending = false;
+        if (!result?.ok) notice('Não consegui ajustar o volume do Spotify.',true);
+      }
+    });
+    return volumeSaveChain;
+  }
   function drawTrack(data = {}) {
     // Evita que uma consulta antiga reverta o ícone logo após o clique.
     playing = Date.now() < optimisticPlayingUntil ? playing : !!data.playing;
@@ -62,13 +98,16 @@
     lastSync = {duration,position,playing,at:Date.now()};
     drawTime();
     $('seek').disabled = !data.canSeek || !duration;
-    const volume = data.volume;
-    $('spotify-volume').disabled = volume === null || volume === undefined || !data.canVolume;
-    if (!draggingVolume) {
-      if (Number.isFinite(volume)) $('spotify-volume').value = String(volume);
-      $('spotify-volume-label').textContent = Number.isFinite(volume) ? `${volume}%` : '--';
-      UI.setRangeBackground($('spotify-volume'));
+    const volume = Number(data.volume);
+    $('spotify-volume').disabled = !spotifyId || !data.canVolume;
+    // Se o usuário mudar diretamente o Spotify, os dois controles acompanham
+    // quando não existe amplificação >100% e não há comando pendente.
+    if (Number.isFinite(volume) && data.volume !== null && data.volume !== undefined &&
+        !draggingVolume && !spotifyVolumeSyncPending && Date.now()-volumeLastTouched>2200 &&
+        desiredVolume <= 100 && Math.abs(volume-desiredVolume)>1) {
+      void persistVolume(volume,{syncSpotify:false});
     }
+    if (!draggingVolume) renderVolume();
     setPlaybackIcon();
     for (const id of ['previous','next','play-pause']) $(id).disabled = !data.canTransport;
     $('playlist').disabled = !spotifyId;
@@ -171,12 +210,17 @@
   $('spotify-volume').addEventListener('pointerdown', () => {draggingVolume = true;});
   $('spotify-volume').addEventListener('input', () => {
     draggingVolume = true;
-    $('spotify-volume-label').textContent = `${$('spotify-volume').value}%`;
+    const shown = Number($('spotify-volume').value);
+    $('spotify-volume-label').textContent = `${shown}%`;
+    document.querySelector('.mp3-bottom')?.classList.remove('volume-over-limit');
     UI.setRangeBackground($('spotify-volume'));
+    clearTimeout(dragVolumeTimer);
+    dragVolumeTimer = setTimeout(() => {void persistVolume(shown);}, 80);
   });
   $('spotify-volume').addEventListener('change', () => {
+    clearTimeout(dragVolumeTimer);
     draggingVolume = false;
-    void clickSpotify('VOLUME',{fraction:Number($('spotify-volume').value)/100});
+    void persistVolume(Number($('spotify-volume').value));
   });
   if (window.parent !== window) {
     window.addEventListener('message', (event) => {
@@ -211,6 +255,16 @@
   async function init() {
     try {
       currentWindowId = (await chrome.windows.getCurrent()).id;
+      const saved = await chrome.storage.local.get('pulseSettings');
+      desiredVolume = Pulse.normalize(saved.pulseSettings).volume;
+      renderVolume();
+      chrome.storage.onChanged.addListener((changes,area) => {
+        if (area==='local' && changes.pulseSettings && !draggingVolume) {
+          desiredVolume=Pulse.normalize(changes.pulseSettings.newValue).volume;
+          volumeLastTouched=Date.now();
+          renderVolume();
+        }
+      });
       await Promise.all([refreshTrack(),refreshCapture()]);
       setInterval(() => {void refreshTrack().catch(() => {});},550);
       setInterval(drawTime,160);

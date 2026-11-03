@@ -109,3 +109,17 @@ body.popup-body{height:426px;min-height:426px;max-height:426px;}
 .mp3-transport #open-eq.is-active {background:#3b4247;border-color:#a4adb0;color:#fff;}
 
 .mp3-transport #playlist.is-active{background:#3b4247;border-color:#a4adb0;color:#fff;}
+
+
+/* 13.8: volume extra só no EQ. O player mostra 100% de trilho vermelho
+   e o valor real, mas seu slider permanece limitado a 100%. */
+.mp3-bottom.volume-over-limit input[type="range"] {
+  background:linear-gradient(90deg,#f06b71 100%,#f06b71 100%);
+}
+.mp3-bottom.volume-over-limit input[type="range"]::-webkit-slider-thumb {
+  background:#ff737c;border-color:#f7a1a6;box-shadow:0 0 0 2px #202326;
+}
+.mp3-bottom.volume-over-limit input[type="range"]::-moz-range-thumb {
+  background:#ff737c;border-color:#f7a1a6;
+}
+.mp3-bottom.volume-over-limit .mp3-volume-val {color:#ff747c;font-weight:750;}
