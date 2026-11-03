@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulse EQ — Equalizador</title><link rel="stylesheet" href="style.css"></head>
+<body class="sidepanel-body"><main class="panel-layout">
+  <header class="panel-header"><span class="mini-mark"><b></b><b></b><b></b><b></b></span><div><h1>PULSE <strong>EQ</strong></h1><small>ÁUDIO PERSONALIZADO</small></div><span class="panel-v2">02 / PRO</span></header>
+  <section class="now-strip"><div class="small-art"><img id="side-art" alt="Capa da música" hidden><span id="side-placeholder">♫</span></div><div class="side-track"><strong id="side-title">Spotify Web</strong><span id="side-artist">Nenhuma música detectada</span></div><button class="mini-play" id="side-play" aria-label="Reproduzir ou pausar"><svg viewBox="0 0 24 24"><path d="M7 5v14l12-7Z"/></svg></button></section>
+  <div class="connection-row"><div><span class="signal-light" id="side-led"></span><span id="side-state">PROCESSAMENTO DESLIGADO</span></div><button id="side-toggle" class="power-btn">ATIVAR</button></div>
+  <button type="button" id="side-disconnect" class="capture-disconnect" title="Liberar a captura de áudio do Spotify" hidden>Desconectar captura do Spotify</button>
+  <div class="capture-help" id="capture-help" role="alert" hidden><strong>Conexão inicial necessária</strong><span id="capture-help-text">Uma única vez, abra o Spotify e clique no ícone Pulse EQ na barra do Brave. Depois, use apenas Ativar/Desativar.</span><button type="button" id="capture-go-spotify">IR AO SPOTIFY</button></div>
+  <section class="panel-device">
+    <div class="section-title"><div><span class="eyebrow">01 / PERFIL SONORO</span><h2>Equalizador</h2></div><button class="text-button" id="reset-all">REDEFINIR</button></div>
+    <div class="preset-select-row"><label for="preset">PERFIL</label><select id="preset" aria-label="Perfil do equalizador"></select></div>
+    <div class="preset-actions"><button class="utility-btn" id="save-preset">+ Salvar perfil</button><button class="utility-btn danger" id="delete-preset" disabled>Excluir salvo</button></div>
+    <div class="eq-grid-header"><span>+12 dB</span><label class="switch" title="Ativar e desativar os efeitos"><input id="enabled" type="checkbox" checked><span class="switch-track"></span><span>EQ LIGADO</span></label></div>
+    <div class="eq-scroll"><div class="eq-bands" id="eq-bands"></div></div>
+    <div class="eq-footer"><span>−12 dB</span><span>10 BANDAS • HZ</span></div>
+    <div class="visualizer" id="visualizer" aria-label="Visualização das frequências"></div>
+  </section>
+  <section class="control-section"><div class="section-title"><div><span class="eyebrow">02 / POTÊNCIA</span><h2>Volume & tonalidade</h2></div></div>
+    <div class="slider-control"><div><label for="volume">Amplificação de volume</label><output id="volume-val">100%</output></div><input class="range" id="volume" type="range" min="0" max="300" step="1" value="100"><small>Ganho adicional sobre o volume do Spotify</small></div>
+    <div class="slider-control"><div><label for="bass">Bass Boost</label><output id="bass-val">+0 dB</output></div><input class="range" id="bass" type="range" min="0" max="18" step="1" value="0"></div>
+    <div class="slider-control"><div><label for="treble">Treble Boost</label><output id="treble-val">+0 dB</output></div><input class="range" id="treble" type="range" min="0" max="12" step="1" value="0"></div>
+    <div class="slider-control"><div><label for="preamp">Pré-amplificador</label><output id="preamp-val">0 dB</output></div><input class="range" id="preamp" type="range" min="-12" max="6" step="1" value="0"></div>
+  </section>
+  <section class="control-section"><div class="section-title"><div><span class="eyebrow">03 / SAÍDA</span><h2>Áudio & proteção</h2></div></div>
+    <div class="slider-control"><div><label for="balance">Balanço estéreo</label><output id="balance-val">Centro</output></div><input class="range" id="balance" type="range" min="-100" max="100" step="1" value="0"><div class="slider-ticks"><span>ESQUERDA</span><span>CENTRO</span><span>DIREITA</span></div></div>
+    <div class="toggle-card"><div><strong>Limitador de picos</strong><small>Reduz picos altos e a distorção; não elimina toda saturação.</small></div><label class="switch"><input id="limiter" type="checkbox" checked aria-label="Limitador de picos"><span class="switch-track"></span></label></div>
+  </section>
+  <div class="panel-notice" id="side-notice" role="status">Abra o Spotify e conecte uma vez. Depois, ative os efeitos quando quiser.</div>
+  <footer class="panel-footer"><span>PULSE EQ 13.7</span><span>LOCAL • SEM UPLOAD DE ÁUDIO</span></footer>
+</main><script src="shared.js"></script><script src="ui-common.js"></script><script src="sidepanel.js"></script></body></html>

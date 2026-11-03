@@ -1,0 +1,9 @@
+*.zip
+*.crx
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
+preview-*.png
+sample-artwork.*

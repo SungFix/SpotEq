@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Pulse EQ — Player</title>
+  <link rel="stylesheet" href="player.css">
+</head>
+<body class="popup-body" aria-label="Player do Spotify e Pulse EQ">
+    <div class="mp3-cover">
+      <img id="artwork" alt="Capa do álbum" hidden>
+      <div id="cover-placeholder" class="mp3-empty">
+        <svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="29" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="38" cy="38" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="38" cy="38" r="2.1" fill="currentColor"/></svg>
+        <span>SPOTIFY WEB</span>
+      </div>
+    </div>
+    <div class="mp3-track" aria-live="polite">
+      <div id="track-title">Nenhuma música tocando</div>
+      <div id="track-artist">Abra o Spotify Web</div>
+    </div>
+    <div class="mp3-scrub">
+      <input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Posição na música" disabled>
+      <div class="mp3-time"><span id="position">0:00</span><span id="duration">0:00</span></div>
+    </div>
+    <div class="mp3-transport" aria-label="Controles de reprodução">
+      <button type="button" id="playlist" class="mp3-step mp3-aux" aria-expanded="false" aria-label="Abrir biblioteca e pesquisa do Spotify" title="Abrir biblioteca e pesquisa do Spotify">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7.25h9M5 12h9M5 16.75h7M17.25 15.2v-6.9l4 6.9v0l-4-2.2"/></svg>
+      </button>
+      <button type="button" id="previous" class="mp3-step" aria-label="Música anterior" title="Música anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6v12M17.5 7 10 12l7.5 5V7Z"/></svg>
+      </button>
+      <button type="button" id="play-pause" class="mp3-play" aria-label="Reproduzir" title="Reproduzir">
+        <svg id="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5 19 12 9 18.5V5.5Z"/></svg>
+      </button>
+      <button type="button" id="next" class="mp3-step" aria-label="Próxima música" title="Próxima música">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6.5 7 14 12l-7.5 5V7Z"/></svg>
+      </button>
+      <button type="button" id="open-eq" class="mp3-step mp3-aux" aria-expanded="false" aria-label="Abrir equalizador" title="Abrir equalizador">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6.5v11M12 4v16M18 8.5v7M4.25 10.25h3.5M10.25 14h3.5M16.25 11.75h3.5"/></svg>
+      </button>
+    </div>
+    <div class="mp3-bottom">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3ZM15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <input id="spotify-volume" type="range" min="0" max="100" step="1" value="50" aria-label="Volume do Spotify" disabled>
+      <span id="spotify-volume-label" class="mp3-volume-val">--</span>
+      <span class="mp3-led" id="signal-light" title="Equalizador desligado"></span>
+    </div>
+    <p id="notice" class="mp3-toast" role="status" hidden></p>
+  <script src="shared.js"></script>
+  <script src="ui-common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Pulse EQ — Biblioteca</title>
+  <link rel="stylesheet" href="library.css">
+</head>
+<body>
+<main class="library">
+  <nav class="tabs" aria-label="Seções da biblioteca">
+    <button type="button" class="selected" data-view="library">Biblioteca</button>
+    <button type="button" data-view="recent">Recentes</button>
+    <button type="button" data-view="search">Pesquisar</button>
+  </nav>
+  <form id="search-form" class="search-row" hidden>
+    <input id="search-query" type="search" placeholder="Nome da música, álbum ou playlist" aria-label="Pesquisar no Spotify" maxlength="120" autocomplete="off">
+    <button type="submit" aria-label="Pesquisar" title="Pesquisar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 5 5"/></svg>
+    </button>
+  </form>
+  <nav id="search-types" class="types" aria-label="Tipo de resultado" hidden>
+    <button type="button" data-type="track" class="selected">Músicas</button>
+    <button type="button" data-type="album">Álbuns</button>
+    <button type="button" data-type="playlist">Playlists</button>
+  </nav>
+  <div class="info" id="source-label">Itens disponíveis na sua biblioteca do Spotify Web.</div>
+  <p class="action-note" id="action-note" role="status" aria-live="polite" hidden></p>
+  <div class="results" id="results" role="list" aria-live="polite"></div>
+  <div class="empty" id="empty">Carregando Spotify...</div>
+  <button class="refresh" id="refresh" type="button">Atualizar resultados</button>
+  <div class="footer">Usa o Spotify Web já aberto · <span id="hint">Resultados dependem do conteúdo carregado no site</span></div>
+</main>
+<script src="ui-common.js"></script>
+<script src="library.js"></script>
+</body>
+</html>

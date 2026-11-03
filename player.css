@@ -1,0 +1,111 @@
+/* Pulse EQ v9: BODY é o aparelho, cantos verdadeiramente arredondados, sem cartão extra.
+   Uma camada totalmente transparente no HTML impede a propagação do fundo do body ao canvas.
+   A janela nativa do Brave ainda pode impor sua própria composição.
+
+   Pulse EQ v8: o BODY é o aparelho, sem cartão extra atrás.
+   Limite externo: o frame do action popup pertence ao Chromium/Brave. */
+:root{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{
+  width:290px; min-width:290px; max-width:290px;
+  margin:0; padding:0; background:linear-gradient(transparent, transparent);
+  overflow:hidden;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+body.popup-body{
+  display:flex;flex-direction:column;
+  width:290px;min-width:290px;max-width:290px;
+  height:auto;min-height:0;overflow:hidden;
+  margin:0; padding:8px 8px 11px;
+  background:#202326;
+  border:0;border-radius:24px;
+  box-shadow:none;color:#f2f4f3;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.34}
+button:focus-visible,input:focus-visible{outline:2px solid #e6edf4;outline-offset:2px}
+.mp3-cover{
+  width:100%;height:239px;flex:none;position:relative;
+  overflow:hidden;display:grid;place-items:center;
+  border:0;border-radius:16px;
+  background:#15191b;
+}
+.mp3-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.mp3-cover img[hidden],.mp3-empty[hidden]{display:none!important}
+.mp3-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:11px;width:100%;height:100%;
+  color:#9ba5ad;font-size:9px;letter-spacing:2.2px;font-weight:700;
+}
+.mp3-empty svg{width:51px;height:51px}
+.mp3-track{height:48px;flex:none;text-align:center;padding:10px 8px 2px}
+#track-title{font-size:12px;font-weight:700;letter-spacing:-.2px;line-height:18px;color:#f7f8f7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#track-artist{font-size:9.5px;line-height:15px;color:#a7b1b7;margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mp3-scrub{padding:0 3px;flex:none}
+.mp3-scrub input,.mp3-bottom input{
+  display:block;width:100%;margin:0;border:0;outline:0;
+  height:4px;appearance:none;-webkit-appearance:none;border-radius:99px;
+  background:linear-gradient(90deg,#edf1f3 var(--fill,0%),#566168 var(--fill,0%));
+  cursor:pointer;
+}
+.mp3-scrub input::-webkit-slider-thumb,.mp3-bottom input::-webkit-slider-thumb{
+  appearance:none;-webkit-appearance:none;width:9px;height:9px;
+  background:#f0f4f6;border:1px solid #89929a;border-radius:50%;box-shadow:0 0 0 2px #202326;
+}
+.mp3-scrub input::-moz-range-thumb,.mp3-bottom input::-moz-range-thumb{width:9px;height:9px;background:#f0f4f6;border:1px solid #89929a;border-radius:50%}
+.mp3-scrub input:disabled,.mp3-bottom input:disabled{opacity:.6;cursor:default}
+.mp3-time{display:flex;justify-content:space-between;margin-top:7px;color:#aab5bd;font-size:9px;font-variant-numeric:tabular-nums;letter-spacing:.1px}
+.mp3-transport{
+  display:grid;grid-template-columns:1fr 1fr 1.2fr 1fr 1fr;
+  align-items:center;justify-items:center;gap:4px;
+  padding:2px 0 0;height:64px;flex:none;
+}
+.mp3-transport button{
+  display:grid;place-items:center;flex-shrink:0;padding:0;
+  background:transparent;color:#e7e9e8;
+  transition:transform .12s,background .12s;
+}
+.mp3-transport .mp3-step{
+  height:35px;width:35px;border-radius:50%;
+  background:#292e32;border:1px solid #3c444a;
+}
+.mp3-transport .mp3-step svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mp3-transport .mp3-aux svg{width:16px;height:16px}
+.mp3-transport .mp3-play{
+  height:45px;width:45px;border:0;border-radius:50%;
+  background:#f2f4f5;color:#202326;
+}
+.mp3-transport .mp3-play svg{width:22px;height:22px;fill:currentColor}
+.mp3-transport .mp3-step:hover:not(:disabled){background:#3b4247}
+.mp3-transport .mp3-play:hover:not(:disabled){background:#fff}
+.mp3-transport button:hover:not(:disabled){transform:scale(1.055)}
+.mp3-transport button:active:not(:disabled),.mp3-transport button.is-sending{transform:scale(.92)}
+.mp3-bottom{
+  flex:none;height:34px;display:flex;align-items:center;gap:8px;
+  padding:0 9px;border:0;border-radius:10px;
+  background:#181b1e;
+}
+.mp3-bottom>svg{width:15px;height:15px;flex:none;color:#aeb8bf}
+.mp3-bottom input{flex:1;width:auto;min-width:20px;height:3px}
+.mp3-volume-val{font-size:9px;min-width:31px;text-align:right;color:#d6dee1;font-variant-numeric:tabular-nums}
+.mp3-led{height:5px;width:5px;min-width:5px;background:#687478;border-radius:50%;opacity:.9}
+.mp3-led.on{background:#a7dfb1;box-shadow:0 0 6px #a7dfb180}
+.mp3-toast{
+  position:fixed;z-index:5;top:50%;left:12px;right:12px;
+  transform:translateY(-50%);padding:10px;
+  border-radius:9px;border:1px solid #56616a;
+  background:#13171bee;color:#edf1f3;text-align:center;font-size:10px;line-height:1.4;
+}
+.mp3-toast[hidden]{display:none}
+.mp3-toast.error{color:#ffd0d0}
+@media(prefers-reduced-motion:reduce){.mp3-transport button{transition:none}}
+
+/* O contêiner visível é o aparelho, não um quadrado atrás dele. */
+html{height:426px;background:transparent!important;}
+body.popup-body{height:426px;min-height:426px;max-height:426px;}
+
+/* v13: realce discreto quando o equalizador estiver expandido. */
+.mp3-transport #open-eq.is-active {background:#3b4247;border-color:#a4adb0;color:#fff;}
+
+.mp3-transport #playlist.is-active{background:#3b4247;border-color:#a4adb0;color:#fff;}

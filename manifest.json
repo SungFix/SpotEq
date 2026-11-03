@@ -1,0 +1,75 @@
+{
+  "manifest_version": 3,
+  "name": "Pulse EQ — Player & Equalizador",
+  "short_name": "Pulse EQ",
+  "version": "13.7.0",
+  "description": "Player, biblioteca e equalizador Spotify Web com conexão local preparada uma vez por sessão, Ativar/Desativar instantâneos e desligamento explícito da captura.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "tabCapture",
+    "offscreen",
+    "storage",
+    "sidePanel",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://open.spotify.com/*"
+  ],
+  "action": {
+    "default_title": "Pulse EQ — Mostrar ou ocultar player flutuante"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://open.spotify.com/*"
+      ],
+      "js": [
+        "media-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://open.spotify.com/*"
+      ],
+      "js": [
+        "spotify.js"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; img-src 'self' data: blob: https:;"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "popup.html",
+        "player.css",
+        "shared.js",
+        "ui-common.js",
+        "popup.js",
+        "sidepanel.html",
+        "sidepanel.js",
+        "style.css",
+        "library.html",
+        "library.css",
+        "library.js"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ]
+}
