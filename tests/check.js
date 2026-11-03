@@ -7,7 +7,7 @@ const dir = path.resolve(__dirname, '..');
 const src = file => fs.readFileSync(path.join(dir, file), 'utf8');
 const manifest = JSON.parse(src('manifest.json'));
 assert.equal(manifest.manifest_version, 3);
-assert.equal(manifest.version, '13.8.0');
+assert.equal(manifest.version, '13.9.0');
 assert(!('default_popup' in manifest.action));
 assert(manifest.web_accessible_resources.some(x=>['popup.html','sidepanel.html','sidepanel.js','style.css'].every(f=>x.resources.includes(f))));
 assert(manifest.permissions.includes('sidePanel'));

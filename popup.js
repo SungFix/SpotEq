@@ -125,7 +125,9 @@
   }
   function drawCapture() {
     $('signal-light').classList.toggle('on', !!capture.active);
-    $('signal-light').title = capture.active ? 'Equalizador ativo' : 'Equalizador desligado';
+    $('signal-light').classList.toggle('ready', !!capture.ready && !capture.active);
+    $('signal-light').title = capture.active ? 'Equalizador ativo' :
+      capture.ready ? 'Spotify conectado · efeitos desligados' : 'Spotify ainda não conectado para equalização';
   }
   async function refreshTrack() {
     if (trackRefreshBusy || draggingSeek || draggingVolume) return;
@@ -133,7 +135,7 @@
     try {
       // Consultar o conteúdo da aba é rápido; localizar abas a cada 550 ms não é necessário.
       if (!spotifyId || Date.now() - lastTabScan > 3500) {
-        const {selected} = await UI.findSpotify();
+        const {selected} = await UI.findSpotify(capture.ready ? capture.tabId : null);
         spotifyId = selected?.id ?? null;
         lastTabScan = Date.now();
       }

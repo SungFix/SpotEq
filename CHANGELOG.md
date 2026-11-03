@@ -1,3 +1,11 @@
+## 13.9.0 — conexão automática e autorização única por captura
+
+- Reconhecimento automático do Spotify Web mesmo com outras abas abertas.
+- Indicador de conexão na extensão (1× → OK → EQ); primeira autorização respeita o gesto exigido pelo Brave.
+- Ao receber autorização, a captura fica pronta sem ligar o equalizador; Ativar/Desativar alternam efeitos sem recriar o stream.
+- Prioriza a aba capturada quando há várias abas do Spotify; orientações mais claras quando a conexão não existe.
+- Preservados o player, os controles de volume, a biblioteca e o equalizador.
+
 # Histórico de versões
 
 ## 13.8.0 — Volume único e visualizador corrigido

@@ -123,3 +123,6 @@ body.popup-body{height:426px;min-height:426px;max-height:426px;}
   background:#ff737c;border-color:#f7a1a6;
 }
 .mp3-bottom.volume-over-limit .mp3-volume-val {color:#ff747c;font-weight:750;}
+
+/* v13.9: conexão preparada sem equalização é sinalizada em azul discreto */
+.mp3-led.ready:not(.on){background:#91b6c9;box-shadow:0 0 5px #91b6c966;}

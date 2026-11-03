@@ -144,9 +144,9 @@
     $('side-led').classList.toggle('on', !!capture.active);
     $('side-state').textContent = capture.active ? 'EQUALIZADOR ATIVO' :
       capture.ready ? 'CONEXÃO PRONTA · SEM EFEITOS' :
-      activationRequired ? 'CONEXÃO INICIAL NECESSÁRIA' : 'PROCESSAMENTO DESLIGADO';
+      activationRequired ? 'CONEXÃO INICIAL NECESSÁRIA' : 'AGUARDANDO SPOTIFY';
     $('side-toggle').textContent = capture.active ? 'DESATIVAR' : 'ATIVAR';
-    $('side-toggle').disabled = captureBusy || (!capture.active && !activeSpotify);
+    $('side-toggle').disabled = captureBusy || (!capture.ready && !activeSpotify);
     $('side-disconnect').hidden = !capture.ready;
     $('side-disconnect').disabled = captureBusy;
   }
@@ -155,8 +155,8 @@
     if (result.ok) { capture = result; if (capture.ready && activationRequired) showCaptureHelp(false); drawCapture(); }
   }
   async function refreshSpotify() {
-    const tabs = await UI.findSpotify();
-    spotifyId = tabs.selected?.id || null;
+    const tabs = await UI.findSpotify(capture.ready ? capture.tabId : null);
+    spotifyId = tabs.selected?.id ?? null;
     activeSpotify = !!spotifyId; // A interface funciona em outra aba; a captura requer autorização na aba do Spotify.
     originalTabId = tabs.active?.id ?? null;
     const data = await UI.command(spotifyId, 'STATUS');
@@ -173,6 +173,14 @@
       UI.safeArtwork($('side-art'), null);
       $('side-placeholder').hidden = false;
       $('side-play').disabled = true;
+    }
+    // Reconhece a aba automaticamente, mas só o gesto do usuário nela autoriza o áudio.
+    // Não reabre ajuda se a conexão já está pronta nem esconde mensagens de erro atuais.
+    if (!capture.ready && spotifyId && !activationRequired) {
+      showCaptureHelp(true, 'Spotify detectado. Na primeira vez, clique uma vez no ícone SpotEq enquanto estiver na aba do Spotify. Depois, só use Ativar/Desativar aqui, de qualquer aba.');
+    }
+    if (!spotifyId && activationRequired && !capture.ready) {
+      showCaptureHelp(false);
     }
     drawCapture();
   }

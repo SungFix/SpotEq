@@ -27,6 +27,15 @@ chrome.tabs.onRemoved?.addListener(tabId => {
   })().catch(() => {});
 });
 
+
+chrome.tabs.onUpdated?.addListener((tabId, info, tab) => {
+  if (info.status !== 'complete' || !tab?.url?.startsWith('https://open.spotify.com/')) return;
+  void (async () => {
+    const current=await audioCommand('GET_STATUS');
+    await showSpotifyBadge(tabId, current?.ready && current.tabId === tabId ? (current.active?'active':'ready') : 'permission');
+  })().catch(() => {});
+});
+
 let creating;
 async function hasOffscreen() {
   return (await chrome.runtime.getContexts({ contextTypes: ['OFFSCREEN_DOCUMENT'], documentUrls: [chrome.runtime.getURL(OFFSCREEN)] })).length > 0;
@@ -46,6 +55,20 @@ async function audioCommand(type, extra = {}) {
   return chrome.runtime.sendMessage({ target: 'audio', type, ...extra });
 }
 function errorText(error) { return String(error?.message || error || 'Falha ao iniciar a captura.'); }
+// O indicador é informativo: a permissão não é concedida pelo badge.
+async function showSpotifyBadge(tabId, state) {
+  if (!Number.isInteger(tabId) || !chrome.action?.setBadgeText) return;
+  const label = state === 'active' ? 'EQ' : state === 'ready' ? 'OK' : '1×';
+  const color = state === 'active' ? '#528a61' : state === 'ready' ? '#536976' : '#80694b';
+  try {
+    await chrome.action.setBadgeBackgroundColor({tabId, color});
+    await chrome.action.setBadgeText({tabId, text:label});
+    await chrome.action.setTitle({tabId, title: state === 'active'
+      ? 'SpotEq: equalizador ligado' : state === 'ready'
+      ? 'SpotEq: Spotify conectado; efeitos desligados' : 'SpotEq: clique aqui uma vez para preparar o áudio'});
+  } catch (_) { /* Badges são opcionais e não alteram o áudio. */ }
+}
+
 function isAuthorizationError(error) {
   return /activeTab|not been invoked|not authorized|not permitted|permission|user gesture|access denied|has not been granted/i.test(errorText(error));
 }
@@ -72,7 +95,10 @@ async function startRequestedCapture(msg) {
   const existing = await audioCommand('GET_STATUS');
   if (existing?.ready && existing.tabId === msg.tabId) {
     const result = await audioCommand('SET_PROCESSING', {enabled:true,settings:msg.settings});
-    if (result?.ok) await chrome.storage.session.remove(AUTH_KEY);
+    if (result?.ok) {
+      await chrome.storage.session.remove(AUTH_KEY);
+      await showSpotifyBadge(msg.tabId, result.active ? 'active' : 'ready');
+    }
     return result;
   }
   // Uma aba de Spotify diferente necessita de nova invocação nessa aba.
@@ -88,6 +114,7 @@ async function startRequestedCapture(msg) {
       createdAt: Date.now()
     };
     await chrome.storage.session.set({ [AUTH_KEY]: auth });
+    await showSpotifyBadge(msg.tabId, 'permission');
     return {
       ok:false, code:'AUTH_REQUIRED', needsAuthorization:true, tabId:msg.tabId,
       error:'O Brave precisa autorizar a aba do Spotify. Abra essa aba e clique no ícone Pulse EQ na barra do Brave. A captura iniciará automaticamente.'
@@ -96,6 +123,7 @@ async function startRequestedCapture(msg) {
   try {
     const result = await startCapturedAudio(msg.tabId, msg.settings, streamId);
     await chrome.storage.session.remove(AUTH_KEY);
+    await showSpotifyBadge(msg.tabId, result.active ? 'active' : 'ready');
     return result;
   } catch (err) { return { ok:false, error:`Falha ao iniciar áudio: ${errorText(err)}` }; }
 }
@@ -187,8 +215,12 @@ chrome.runtime.onMessage.addListener((msg, sender, respond) => {
   if (['STATUS','STOP','DISCONNECT','UPDATE','SPECTRUM'].includes(msg.type)) {
     const action = { STATUS: 'GET_STATUS', STOP: 'SET_PROCESSING', DISCONNECT: 'STOP_CAPTURE', UPDATE: 'UPDATE_SETTINGS', SPECTRUM: 'GET_SPECTRUM' }[msg.type];
     (async () => {
+      const before = msg.type === 'DISCONNECT' ? await audioCommand('GET_STATUS') : null;
       const result = await audioCommand(action, { settings: msg.settings, enabled: false });
       if (msg.type === 'DISCONNECT') await chrome.storage.session.remove(AUTH_KEY);
+      const tabId = before?.tabId ?? result?.tabId;
+      if (result?.ok && Number.isInteger(tabId) && msg.type !== 'SPECTRUM' && msg.type !== 'STATUS')
+        await showSpotifyBadge(tabId, result.ready ? (result.active ? 'active' : 'ready') : 'permission');
       return result;
     })().then(respond, e => respond({ok:false,error:errorText(e)}));
     return true;
@@ -205,6 +237,7 @@ async function finishPendingCapture(tab) {
     const result = await startCapturedAudio(tab.id, data.pulseSettings, streamId);
     if (!result.active) throw new Error('O processamento não iniciou.');
     await chrome.storage.session.remove(AUTH_KEY);
+    await showSpotifyBadge(tab.id, 'active');
     if (Number.isInteger(pending.returnTabId) && pending.returnTabId !== tab.id) {
       try {
         const original = await chrome.tabs.get(pending.returnTabId);
@@ -229,6 +262,7 @@ async function armSpotifyFromAction(tab) {
   const data = await chrome.storage.local.get('pulseSettings');
   const result = await startCapturedAudio(tab.id, data.pulseSettings, id, false);
   await chrome.storage.session.remove(AUTH_KEY);
+  await showSpotifyBadge(tab.id, 'ready');
   return result;
 }
 // O ícone abre/fecha o player na página. Uma solicitação de autorização pendente
@@ -238,7 +272,11 @@ chrome.action.onClicked.addListener(async (tab) => {
     if (tab?.url?.startsWith('https://open.spotify.com/')) {
       if (await finishPendingCapture(tab)) return;
       try { await armSpotifyFromAction(tab); }
-      catch (error) { console.warn('Pulse EQ: a conexão de áudio não pôde ser preparada nessa aba', error); }
+      catch (error) {
+        console.warn('SpotEq: conexão de áudio não preparada na aba Spotify', error);
+        await showSpotifyBadge(tab.id, 'permission');
+        await chrome.storage.session.set({[AUTH_KEY]:{tabId:tab.id, returnTabId:null, createdAt:Date.now(), lastError:errorText(error)}});
+      }
     }
     let target = tab;
     if (!/^https?:\/\//i.test(target?.url || '')) {

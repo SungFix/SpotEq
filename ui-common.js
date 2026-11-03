@@ -11,11 +11,12 @@ const UI = (() => {
     await chrome.storage.local.set({ [STORAGE_KEY]: v });
     return chrome.runtime.sendMessage({ target: 'worker', type: 'UPDATE', settings: v });
   }
-  async function findSpotify() {
+  async function findSpotify(preferredTabId = null) {
     const all = await chrome.tabs.query({url: 'https://open.spotify.com/*'});
     const active = await chrome.tabs.query({active:true,currentWindow:true});
     const current = active[0];
-    const selected = all.find(t => t.id === current?.id) ||
+    const selected = all.find(t => t.id === preferredTabId) ||
+      all.find(t => t.id === current?.id) ||
       all.find(t => t.windowId === current?.windowId && t.audible) ||
       all.find(t => t.audible) ||
       all.sort((a,b) => (b.lastAccessed || 0) - (a.lastAccessed || 0))[0] || null;
