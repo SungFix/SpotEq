@@ -1,14 +1,14 @@
 {
- "versao": "1.6.2",
+ "versao": "1.6.3",
  "electron": "45.8.2",
  "novidades": [
-  "Onda maior e só no fundo, sem anéis nos ícones",
-  "Pastas da biblioteca também com o Spotify em grade (precisa da extensão 17.0.4)",
-  "A Biblioteca avisa quando a extensão está antiga ou a aba do Spotify precisa de F5"
+  "Player 2: borda na mesma grossura e cor da peça do modo jogo, em todos os formatos",
+  "Biblioteca: as playlists que tinham sumido voltam a aparecer (precisa da extensão 17.0.5)",
+  "Biblioteca: botão para atualizar a extensão sem baixar arquivo"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 699948,
-  "sha256": "e6cf9a3a723c0d5b868cff6a64c1ea8b766600dd66a26b5b7bcc4afa6acd8b3f"
+  "tamanho": 1323516,
+  "sha256": "057eb2eeb7e9642af7f15434064691c33bf5ba5b6bd42a0880431e14aac759ae"
  }
 }
