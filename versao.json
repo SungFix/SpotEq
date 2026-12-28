@@ -1,13 +1,13 @@
 {
- "versao": "1.5.3",
+ "versao": "1.5.4",
  "electron": "45.8.2",
  "novidades": [
-  "Letra: procura a versão com o tempo dos versos quando a primeira vem só com texto",
-  "Letra sem tempo agora anda por estimativa; clique no verso que está tocando para acertar"
+  "Letra igual à da extensão: mesmo movimento, mesmo destaque e mesma sincronia",
+  "Sincronia e tamanho da letra valem no VoZz e na extensão ao mesmo tempo"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 681957,
-  "sha256": "d4c9fd52113a51ab4a5657bc99744c2769b99defb83ae886c542959b187240da"
+  "tamanho": 687912,
+  "sha256": "9db49ce0087ec57a7de29cd126a0f341d278d96a6893efa6919ed72499430831"
  }
 }
