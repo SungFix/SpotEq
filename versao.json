@@ -1,14 +1,13 @@
 {
- "versao": "1.5.2",
+ "versao": "1.5.3",
  "electron": "45.8.2",
  "novidades": [
-  "A letra acompanha a música no tempo certo",
-  "A letra não vem mais de outra versão quando a música troca",
-  "Tela levada para longe do player continua aberta quando ele fecha"
+  "Letra: procura a versão com o tempo dos versos quando a primeira vem só com texto",
+  "Letra sem tempo agora anda por estimativa; clique no verso que está tocando para acertar"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 678817,
-  "sha256": "70b939000302d57e004af0e8628a97deca5ebfa08a2417161d8fe2b21b7040de"
+  "tamanho": 681957,
+  "sha256": "d4c9fd52113a51ab4a5657bc99744c2769b99defb83ae886c542959b187240da"
  }
 }
