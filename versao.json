@@ -1,13 +1,16 @@
 {
- "versao": "1.5.4",
+ "versao": "1.6.0",
  "electron": "45.8.2",
  "novidades": [
-  "Letra igual à da extensão: mesmo movimento, mesmo destaque e mesma sincronia",
-  "Sincronia e tamanho da letra valem no VoZz e na extensão ao mesmo tempo"
+  "Biblioteca já abre cheia, com as suas pastas e o que tem dentro delas",
+  "Tocar, pular e trocar de música respondem na hora (precisa da extensão 17.0.3)",
+  "As ondas da barra continuam com a música pausada",
+  "Leque com borda mais grossa e ondas mais suaves",
+  "Muito mais leve: gasta bem menos processador"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 687912,
-  "sha256": "9db49ce0087ec57a7de29cd126a0f341d278d96a6893efa6919ed72499430831"
+  "tamanho": 697492,
+  "sha256": "a52976730e21bbc990f4b8edfa8b9019e0563422feb0868fa7933591eec9ba2f"
  }
 }
