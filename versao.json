@@ -1,16 +1,14 @@
 {
- "versao": "1.5.0",
+ "versao": "1.5.1",
  "electron": "45.8.2",
  "novidades": [
-  "Personalizar refeito, com prévia e páginas",
-  "Barra: formatos, fundos e acabamentos novos",
-  "Temporizador e avisos novos",
-  "Esconder e voltar sem piscar",
-  "Abre Spotify e Discord sozinho"
+  "Desligar \"música abaixa quando falam\" agora desliga de verdade, também no navegador",
+  "A música só abaixa, sem ficar abafada",
+  "Pessoas da call lado a lado no modo jogo, com pontinhos quando passam de 3"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 670556,
-  "sha256": "0eabec608f99c7eab446094af6d38783727795f0bfd9cff688088c995857d30d"
+  "tamanho": 676714,
+  "sha256": "549d25cc39048503777edc64ba8f9f76e82c50e86e9066bf6c1b988d6fafd993"
  }
 }
