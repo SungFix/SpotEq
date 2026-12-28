@@ -1,14 +1,14 @@
 {
- "versao": "1.5.1",
+ "versao": "1.5.2",
  "electron": "45.8.2",
  "novidades": [
-  "Desligar \"música abaixa quando falam\" agora desliga de verdade, também no navegador",
-  "A música só abaixa, sem ficar abafada",
-  "Pessoas da call lado a lado no modo jogo, com pontinhos quando passam de 3"
+  "A letra acompanha a música no tempo certo",
+  "A letra não vem mais de outra versão quando a música troca",
+  "Tela levada para longe do player continua aberta quando ele fecha"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 676714,
-  "sha256": "549d25cc39048503777edc64ba8f9f76e82c50e86e9066bf6c1b988d6fafd993"
+  "tamanho": 678817,
+  "sha256": "70b939000302d57e004af0e8628a97deca5ebfa08a2417161d8fe2b21b7040de"
  }
 }
