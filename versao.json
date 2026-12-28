@@ -1,16 +1,12 @@
 {
- "versao": "1.6.0",
+ "versao": "1.6.1",
  "electron": "45.8.2",
  "novidades": [
-  "Biblioteca já abre cheia, com as suas pastas e o que tem dentro delas",
-  "Tocar, pular e trocar de música respondem na hora (precisa da extensão 17.0.3)",
-  "As ondas da barra continuam com a música pausada",
-  "Leque com borda mais grossa e ondas mais suaves",
-  "Muito mais leve: gasta bem menos processador"
+  "Ondas da barra bem maiores, tocando e com a música pausada"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 697492,
-  "sha256": "a52976730e21bbc990f4b8edfa8b9019e0563422feb0868fa7933591eec9ba2f"
+  "tamanho": 697510,
+  "sha256": "30577b009d8cf41048b1f4259ecf180202c31bebc2cfe1ea8222a2edbeff0649"
  }
 }
