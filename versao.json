@@ -1,12 +1,14 @@
 {
- "versao": "1.6.1",
+ "versao": "1.6.2",
  "electron": "45.8.2",
  "novidades": [
-  "Ondas da barra bem maiores, tocando e com a música pausada"
+  "Onda maior e só no fundo, sem anéis nos ícones",
+  "Pastas da biblioteca também com o Spotify em grade (precisa da extensão 17.0.4)",
+  "A Biblioteca avisa quando a extensão está antiga ou a aba do Spotify precisa de F5"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 697510,
-  "sha256": "30577b009d8cf41048b1f4259ecf180202c31bebc2cfe1ea8222a2edbeff0649"
+  "tamanho": 699948,
+  "sha256": "e6cf9a3a723c0d5b868cff6a64c1ea8b766600dd66a26b5b7bcc4afa6acd8b3f"
  }
 }
