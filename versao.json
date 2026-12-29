@@ -1,16 +1,17 @@
 {
- "versao": "1.7.2",
+ "versao": "1.7.3",
  "electron": "45.8.2",
  "novidades": [
-  "Marca de tela aberta do seu jeito: tracinho, pontinho, anel, brilho, aceso ou sem marca",
-  "O tracinho e o pontinho podem ficar embaixo, em cima, na esquerda ou na direita do ícone",
-  "Dá para mudar o tamanho e a cor da marca em Personalizar, Barra, Detalhes",
-  "Letra, biblioteca e as outras telas também marcam o ícone quando estão abertas",
-  "O botão de adicionar não aparece mais cortado no formato flor"
+  "A onda do modo jogo virou uma opção à parte e combina com qualquer estilo: disco, fita, cartaz, rádio e os outros",
+  "A onda fica sempre no pé da tela, e o modo jogo pode ir para qualquer canto",
+  "Aba nova em Personalizar, Modo jogo, Onda: desenho, altura, largura e lugar",
+  "O visual que vinha junto com a onda agora é o estilo Caixa",
+  "Nos cantos, o modo jogo para inteiro na tela, mesmo aberto",
+  "Trocar de modelo não apaga a onda que você montou"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1368523,
-  "sha256": "fd2cf0a3d974067dae1d92a80e3fa6057480eb0f8b03ae3acecd8272efaa13d3"
+  "tamanho": 1373987,
+  "sha256": "982e6fa0434b88c772535000f5dbe85daca7b2efabd0ad27df1e630c5728fb3a"
  }
 }
