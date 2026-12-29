@@ -1,16 +1,17 @@
 {
- "versao": "1.7.8",
+ "versao": "1.8.0",
  "electron": "45.8.2",
  "novidades": [
-  "Revisão completa do programa",
-  "A onda ganhou uma janela só dela: bem mais leve com as barras de som ligadas, e a peça não ocupa mais a tela toda",
-  "Se o arquivo de ajustes estragar, o VoZz recupera a última cópia boa em vez de não abrir",
-  "Acabamento: nomes do equalizador inteiros, miniaturas dos modelos sem corte e setas dos menus no lugar",
-  "Receitas também aparece em Extras, Ferramentas"
+  "Receitas: fixe uma na tela, veja o total de todas e separe por jogo",
+  "Teclado numérico: um toque faz uma coisa, segurar faz outra",
+  "Avisa quando você fala com o mic mudo",
+  "Desfazer no Personalizar, com Ctrl + Z",
+  "Guarde tudo em um arquivo, em Ajustes",
+  "Nome comprido corre em vez de cortar, e a extensão passa a se atualizar sozinha"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1405335,
-  "sha256": "747fd06c42ef82a9595188b4f576016637e43d48b8180eca0bd606d225fc7369"
+  "tamanho": 1842760,
+  "sha256": "3d4b3363c9cbe90a8fedb0d16afd9972d184d3ce5047f91fae6ad4e755936e3c"
  }
 }
