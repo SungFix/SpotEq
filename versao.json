@@ -1,17 +1,16 @@
 {
- "versao": "1.9.0",
+ "versao": "1.10.0",
  "electron": "45.8.2",
  "novidades": [
-  "Copiados, lembretes, caderno do jogo, mira, imagem fixa e o que tocou hoje",
-  "Print, já volto e temporizador em uma tecla do numérico",
-  "Conta na lupa, conta-gotas, tempo de jogo e relógio com bateria",
-  "Em Extras: internet na tela e volume na borda",
-  "Em Temas: um tema de dia e outro de noite",
-  "Escreva lembretes do seu jeito: tirar o lixo às 20h"
+  "Jeito de tocar: velocidade, som girando, passagem suave e repetir um trecho",
+  "Letra em tela cheia",
+  "Sons e efeitos de voz para a call",
+  "Roleta de álbum",
+  "Volume baixo de madrugada, se quiser"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1919912,
-  "sha256": "715714849893d3af13d1a4a536537582269e05f0806f3c750fe25e6bf27f517b"
+  "tamanho": 1970737,
+  "sha256": "f610a443689c61e5205c68d41414e147bdc038faef71b412fb367e586447ae7c"
  }
 }
