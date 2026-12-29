@@ -1,14 +1,14 @@
 {
- "versao": "1.12.0",
+ "versao": "1.13.0",
  "electron": "45.8.2",
  "novidades": [
-  "Site flutuante, por cima do jogo",
-  "Celular como controle da música, do volume e do mic",
-  "Prateleira para guardar arquivos e pegar depois"
+  "Monte o seu modo jogo, peça por peça, na tela",
+  "Desenhe o formato da sua barra",
+  "Galeria com 18 temas prontos"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6499207,
-  "sha256": "dc69e1c5bbda26ead27a8fb945aecd8b60ed95f19940cdb2e8e999373540f7fc"
+  "tamanho": 6532204,
+  "sha256": "3906c08cf98884c2ab646f901822b15c3e821d1284f49d8eabc617a6d3d79335"
  }
 }

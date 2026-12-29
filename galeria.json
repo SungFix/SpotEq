@@ -1,0 +1,238 @@
+{
+ "temas": [
+  {
+   "nome": "Pôr do sol",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#8a3b52",
+    "fundo2": "#33204a",
+    "destaque": "#ffb36b",
+    "corBotao": "#a4576a",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Fundo do mar",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#0f3d46",
+    "fundo2": "#071f2a",
+    "destaque": "#5ff0d0",
+    "corBotao": "#1d5a63",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Algodão doce",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#f6dcec",
+    "fundo2": "#d5c3f2",
+    "destaque": "#7a43a8",
+    "corBotao": "#fff5fb",
+    "texto": "#3b2550",
+    "corIcone": "#5b3a78",
+    "transparencia": 8
+   }
+  },
+  {
+   "nome": "Mata",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#24331a",
+    "fundo2": "#10190d",
+    "destaque": "#b5ee6a",
+    "corBotao": "#3b4f2c",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Mel",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#fbe3b5",
+    "fundo2": "#f0b75e",
+    "destaque": "#8a4a12",
+    "corBotao": "#fff3d8",
+    "texto": "#40260c",
+    "corIcone": "#6a3d12",
+    "transparencia": 8
+   }
+  },
+  {
+   "nome": "Neve",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#eef4fb",
+    "fundo2": "#c9d9ec",
+    "destaque": "#2f72c4",
+    "corBotao": "#ffffff",
+    "texto": "#1d2b3c",
+    "corIcone": "#3a5270",
+    "transparencia": 8
+   }
+  },
+  {
+   "nome": "Cereja",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#4a1524",
+    "fundo2": "#200a13",
+    "destaque": "#ff6d8a",
+    "corBotao": "#6b2438",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Lavanda",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#e8e2f7",
+    "fundo2": "#c8bdea",
+    "destaque": "#6a4fc0",
+    "corBotao": "#fbf9ff",
+    "texto": "#2c2350",
+    "corIcone": "#4d3f86",
+    "transparencia": 8
+   }
+  },
+  {
+   "nome": "Lua cheia",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#1e2340",
+    "fundo2": "#0c0f20",
+    "destaque": "#f2e2a4",
+    "corBotao": "#343b61",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Terracota",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#5a2f22",
+    "fundo2": "#2a1610",
+    "destaque": "#f7a072",
+    "corBotao": "#7b4635",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Menta",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#dff5ea",
+    "fundo2": "#b2e0cd",
+    "destaque": "#177a5b",
+    "corBotao": "#f7fffb",
+    "texto": "#14352a",
+    "corIcone": "#2d5f4d",
+    "transparencia": 8
+   }
+  },
+  {
+   "nome": "Neon",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#17112b",
+    "fundo2": "#07050f",
+    "destaque": "#ff4fd8",
+    "corBotao": "#2d2150",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Chuva",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#33424f",
+    "fundo2": "#18222b",
+    "destaque": "#8fd3ff",
+    "corBotao": "#4b5e6d",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Pitanga",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#5b1c12",
+    "fundo2": "#260b08",
+    "destaque": "#ffcf4a",
+    "corBotao": "#7f3022",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Papelão",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#d9bd94",
+    "fundo2": "#b8946a",
+    "destaque": "#5a3217",
+    "corBotao": "#ecd6b4",
+    "texto": "#2e1c0e",
+    "corIcone": "#553618",
+    "transparencia": 5
+   }
+  },
+  {
+   "nome": "Aurora",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#17324a",
+    "fundo2": "#1c1238",
+    "destaque": "#7dffb0",
+    "corBotao": "#2b4d69",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Uva",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#331a45",
+    "fundo2": "#170b22",
+    "destaque": "#d79bff",
+    "corBotao": "#4d2c65",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  },
+  {
+   "nome": "Areia preta",
+   "de": "VoZz",
+   "t": {
+    "fundo1": "#262320",
+    "fundo2": "#0f0e0d",
+    "destaque": "#e8c98f",
+    "corBotao": "#3d3833",
+    "texto": "#ffffff",
+    "corIcone": "#ffffff",
+    "transparencia": 30
+   }
+  }
+ ]
+}
