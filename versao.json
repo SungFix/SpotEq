@@ -1,12 +1,15 @@
 {
- "versao": "1.8.1",
+ "versao": "1.8.2",
  "electron": "45.8.2",
  "novidades": [
-  "Equalizador sem a fileira de sons prontos: ficou só com as colunas, mais baixo e mais limpo"
+  "A letra desliza mais lisa e o brilho passa aos poucos de um verso para o outro",
+  "O botão que abre um menu agora também fecha",
+  "Menus abrem sempre na frente das telas",
+  "Equalizador sem a fileira de sons prontos"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1840628,
-  "sha256": "7423632cd782f4069c7ead38724a8ebb6b87fd8d92168b8cbb3295b551f3bcd4"
+  "tamanho": 1844245,
+  "sha256": "d5d8e5277a746010d4465f8b0da6274174c61ec64c89a0cba97eec5b074c0116"
  }
 }
