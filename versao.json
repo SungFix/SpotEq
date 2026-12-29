@@ -1,14 +1,16 @@
 {
- "versao": "1.6.3",
+ "versao": "1.6.4",
  "electron": "45.8.2",
  "novidades": [
-  "Player 2: borda na mesma grossura e cor da peça do modo jogo, em todos os formatos",
-  "Biblioteca: as playlists que tinham sumido voltam a aparecer (precisa da extensão 17.0.5)",
-  "Biblioteca: botão para atualizar a extensão sem baixar arquivo"
+  "Biblioteca: as pastas agora vêm prontas de dentro do Spotify, sem precisar abrir uma por uma (precisa da extensão 17.0.6)",
+  "Onda da barra vai inteira até as pontas, em todos os formatos",
+  "Tamanho da onda: em Barra, Formato",
+  "Cores separadas: borda, onda e anel da música, em Barra, Cores",
+  "Com duas abas do Spotify abertas, a playlist toca na aba certa"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1323516,
-  "sha256": "057eb2eeb7e9642af7f15434064691c33bf5ba5b6bd42a0880431e14aac759ae"
+  "tamanho": 1334038,
+  "sha256": "dc567ab0d45479f4c4434fe24a4bdf01c9feda7b261bba346ba98f51cd63d17a"
  }
 }
