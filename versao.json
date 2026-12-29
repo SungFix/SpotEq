@@ -1,15 +1,16 @@
 {
- "versao": "1.7.1",
+ "versao": "1.7.2",
  "electron": "45.8.2",
  "novidades": [
-  "Fechar o Player 2 não fecha mais o que você abriu por ele: Spotify, Discord e as outras telas ficam na tela, no mesmo lugar",
-  "Abrir uma tela pelo atalho de teclado não traz mais a barra junto",
-  "Clicando com o direito na barra, dá para fechar só ela ou ela e as telas",
-  "Tracinho do ícone aberto menor"
+  "Marca de tela aberta do seu jeito: tracinho, pontinho, anel, brilho, aceso ou sem marca",
+  "O tracinho e o pontinho podem ficar embaixo, em cima, na esquerda ou na direita do ícone",
+  "Dá para mudar o tamanho e a cor da marca em Personalizar, Barra, Detalhes",
+  "Letra, biblioteca e as outras telas também marcam o ícone quando estão abertas",
+  "O botão de adicionar não aparece mais cortado no formato flor"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1360848,
-  "sha256": "b7ca5bfcc71c33cd2258a888ef65025c1b5743a0be00388379d6f255d3d52e70"
+  "tamanho": 1368523,
+  "sha256": "fd2cf0a3d974067dae1d92a80e3fa6057480eb0f8b03ae3acecd8272efaa13d3"
  }
 }
