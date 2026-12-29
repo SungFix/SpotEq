@@ -1,14 +1,15 @@
 {
- "versao": "1.6.9",
+ "versao": "1.7.0",
  "electron": "45.8.2",
  "novidades": [
-  "A ligação das ondas se ajusta a qualquer tamanho da onda do Player 2, que agora vai de 10% a 250%",
-  "A batida sai da onda do modo jogo, viaja pela ligação e chega na barra",
-  "A fusão das ondas ficou mais leve"
+  "Ligação das ondas no desenho de bolhas: a onda da frente segue lisa e as de trás viram bolhas, até contornar a barra",
+  "Montanha, barras e fios não se ligam mais: cada onda fica no seu lugar",
+  "Água mais lisa: a onda não dá mais pulinhos em volta da barra",
+  "Formato escada: a onda contorna por fora, sem se dobrar"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1354130,
-  "sha256": "8a64242241199de916b321a580ebf4e1d649154f0bc757b0ddc50df2766289e9"
+  "tamanho": 1360259,
+  "sha256": "64bb29ede6d96823df898c439a135557c7b7d2c8fda21d9e9161cf7f34642ea6"
  }
 }
