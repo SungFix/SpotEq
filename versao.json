@@ -1,12 +1,13 @@
 {
- "versao": "1.6.7",
+ "versao": "1.6.8",
  "electron": "45.8.2",
  "novidades": [
-  "As ondas da barra e do modo jogo só se ligam quando a barra está no canto de baixo, à esquerda ou à direita"
+  "As ondas da barra e do modo jogo agora são um desenho só nos cantos de baixo: a curva sobe do chão até a barra, sem faixas dobradas",
+  "A ligação também funciona com a onda do modo jogo na largura toda da tela"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1354019,
-  "sha256": "286a8d6104bcc54039e98d25abec4b07f4caba4b13ab9e5eadf7e2b402682a47"
+  "tamanho": 1353156,
+  "sha256": "1989ea97d38003d0f2160678493a9a86c1c72b27daac9cdfe7d9de5b6bdd3d76"
  }
 }
