@@ -1,12 +1,16 @@
 {
- "versao": "1.7.7",
+ "versao": "1.7.8",
  "electron": "45.8.2",
  "novidades": [
-  "Receitas: cada receita pode ter a cor que você escolher"
+  "Revisão completa do programa",
+  "A onda ganhou uma janela só dela: bem mais leve com as barras de som ligadas, e a peça não ocupa mais a tela toda",
+  "Se o arquivo de ajustes estragar, o VoZz recupera a última cópia boa em vez de não abrir",
+  "Acabamento: nomes do equalizador inteiros, miniaturas dos modelos sem corte e setas dos menus no lugar",
+  "Receitas também aparece em Extras, Ferramentas"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1398892,
-  "sha256": "fe39d3aceb4c0c8a219f018e068d001f7948cbe944d637232091bf1a14fc7ee6"
+  "tamanho": 1405335,
+  "sha256": "747fd06c42ef82a9595188b4f576016637e43d48b8180eca0bd606d225fc7369"
  }
 }
