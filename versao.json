@@ -1,14 +1,16 @@
 {
- "versao": "1.13.0",
+ "versao": "1.14.0",
  "electron": "45.8.2",
  "novidades": [
-  "Monte o seu modo jogo, peça por peça, na tela",
-  "Desenhe o formato da sua barra",
-  "Galeria com 18 temas prontos"
+  "Receitas: colar pronta, ler da tela, fazer várias vezes, deixar no topo e trocar por código",
+  "Textos prontos em uma tecla",
+  "A lupa acha o que é seu e abre a wiki no site flutuante",
+  "Contagem para uma data e lembrete para quando o jogo fechar",
+  "Uma tecla esconde tudo do VoZz"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6532204,
-  "sha256": "3906c08cf98884c2ab646f901822b15c3e821d1284f49d8eabc617a6d3d79335"
+  "tamanho": 6556446,
+  "sha256": "8b56b827bba34b04ef6aa844e0c2ad91e863355ddc8477a12e93c4abbdb6e74a"
  }
 }
