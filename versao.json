@@ -1,14 +1,12 @@
 {
- "versao": "1.7.6",
+ "versao": "1.7.7",
  "electron": "45.8.2",
  "novidades": [
-  "Receitas: uma tela para anotar o que você quer fazer e os materiais que faltam, com quanto já tem",
-  "No teclado numérico, uma tecla pode abrir e fechar as Receitas",
-  "Com um campo de texto aberto no VoZz, o teclado numérico volta a escrever números"
+  "Receitas: cada receita pode ter a cor que você escolher"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1396149,
-  "sha256": "a5b55d1454e74d653b738d7f1c21f418c92001e117295e6f8fc55d706264f085"
+  "tamanho": 1398892,
+  "sha256": "fe39d3aceb4c0c8a219f018e068d001f7948cbe944d637232091bf1a14fc7ee6"
  }
 }
