@@ -1,17 +1,12 @@
 {
- "versao": "1.7.3",
+ "versao": "1.7.4",
  "electron": "45.8.2",
  "novidades": [
-  "A onda do modo jogo virou uma opção à parte e combina com qualquer estilo: disco, fita, cartaz, rádio e os outros",
-  "A onda fica sempre no pé da tela, e o modo jogo pode ir para qualquer canto",
-  "Aba nova em Personalizar, Modo jogo, Onda: desenho, altura, largura e lugar",
-  "O visual que vinha junto com a onda agora é o estilo Caixa",
-  "Nos cantos, o modo jogo para inteiro na tela, mesmo aberto",
-  "Trocar de modelo não apaga a onda que você montou"
+  "Teclado numérico: agora uma tecla pode abrir e fechar o Personalizar"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1373987,
-  "sha256": "982e6fa0434b88c772535000f5dbe85daca7b2efabd0ad27df1e630c5728fb3a"
+  "tamanho": 1374155,
+  "sha256": "0fd9bea291eb846b54e6c151261eb40346a906f89cc088a79d105c2417882bce"
  }
 }
