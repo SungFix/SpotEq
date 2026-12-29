@@ -1,12 +1,14 @@
 {
- "versao": "1.7.4",
+ "versao": "1.7.5",
  "electron": "45.8.2",
  "novidades": [
-  "Teclado numérico: agora uma tecla pode abrir e fechar o Personalizar"
+  "Botão direito no modo jogo abre um menu: voltar para o lugar original, levar para um canto, travar, ligar a onda, personalizar e fechar",
+  "O Personalizar agora fecha com animação",
+  "Abrir e fechar bem rápido o modo jogo e o Player 2 acompanha cada toque"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1374155,
-  "sha256": "0fd9bea291eb846b54e6c151261eb40346a906f89cc088a79d105c2417882bce"
+  "tamanho": 1382598,
+  "sha256": "d40e1280710d50d83bd6409fd274502b6755bd1a372ef857505d98732053c9b9"
  }
 }
