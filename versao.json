@@ -1,13 +1,14 @@
 {
- "versao": "1.6.8",
+ "versao": "1.6.9",
  "electron": "45.8.2",
  "novidades": [
-  "As ondas da barra e do modo jogo agora são um desenho só nos cantos de baixo: a curva sobe do chão até a barra, sem faixas dobradas",
-  "A ligação também funciona com a onda do modo jogo na largura toda da tela"
+  "A ligação das ondas se ajusta a qualquer tamanho da onda do Player 2, que agora vai de 10% a 250%",
+  "A batida sai da onda do modo jogo, viaja pela ligação e chega na barra",
+  "A fusão das ondas ficou mais leve"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1353156,
-  "sha256": "1989ea97d38003d0f2160678493a9a86c1c72b27daac9cdfe7d9de5b6bdd3d76"
+  "tamanho": 1354130,
+  "sha256": "8a64242241199de916b321a580ebf4e1d649154f0bc757b0ddc50df2766289e9"
  }
 }
