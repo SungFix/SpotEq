@@ -1,16 +1,16 @@
 {
- "versao": "1.10.0",
+ "versao": "1.11.0",
  "electron": "45.8.2",
  "novidades": [
-  "Jeito de tocar: velocidade, som girando, passagem suave e repetir um trecho",
-  "Letra em tela cheia",
-  "Sons e efeitos de voz para a call",
-  "Roleta de álbum",
-  "Volume baixo de madrugada, se quiser"
+  "Enfeites do ano que combinam com o seu tema. Ele pergunta antes",
+  "Adesivos na tela, com desenhos ou fotos suas",
+  "Clima na barra",
+  "Copiar o texto de qualquer pedaço da tela",
+  "Receita dentro de receita"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1970737,
-  "sha256": "f610a443689c61e5205c68d41414e147bdc038faef71b412fb367e586447ae7c"
+  "tamanho": 6398406,
+  "sha256": "d4ca1902034383487f5fd278c7ecf4e7b56faa9a67b42a3fa771f575510f6256"
  }
 }
