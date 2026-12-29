@@ -1,14 +1,14 @@
 {
- "versao": "1.7.5",
+ "versao": "1.7.6",
  "electron": "45.8.2",
  "novidades": [
-  "Botão direito no modo jogo abre um menu: voltar para o lugar original, levar para um canto, travar, ligar a onda, personalizar e fechar",
-  "O Personalizar agora fecha com animação",
-  "Abrir e fechar bem rápido o modo jogo e o Player 2 acompanha cada toque"
+  "Receitas: uma tela para anotar o que você quer fazer e os materiais que faltam, com quanto já tem",
+  "No teclado numérico, uma tecla pode abrir e fechar as Receitas",
+  "Com um campo de texto aberto no VoZz, o teclado numérico volta a escrever números"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1382598,
-  "sha256": "d40e1280710d50d83bd6409fd274502b6755bd1a372ef857505d98732053c9b9"
+  "tamanho": 1396149,
+  "sha256": "a5b55d1454e74d653b738d7f1c21f418c92001e117295e6f8fc55d706264f085"
  }
 }
