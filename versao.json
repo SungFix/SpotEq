@@ -1,15 +1,13 @@
 {
- "versao": "1.6.5",
+ "versao": "1.6.6",
  "electron": "45.8.2",
  "novidades": [
-  "Adicionar atalhos: saíram os sites e os programas do sistema. Ficou só o que é do VoZz, colar um link, procurar no PC e escolher pasta",
-  "Tela para editar cada ícone sozinho: formato, cor do fundo, cor do desenho, acabamento, tom e tamanho",
-  "Ícone aberto agora tem um tracinho reto embaixo",
-  "Ícone sem fundo não some mais quando está aberto"
+  "Fusão das ondas: a onda da barra e a onda do modo jogo agora se ligam pela beirada da tela e misturam as cores",
+  "Cor da marca do canto das telas: em Telas, Marca do canto"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1341233,
-  "sha256": "b534b88a41467af5bef102d569eb4d73645c850efc04b3eabdb0bbcea4430a02"
+  "tamanho": 1353243,
+  "sha256": "f2f95ceaea0b14e81d121e389ef8b8d24f266499259ef0b4190a090879ceaa81"
  }
 }
