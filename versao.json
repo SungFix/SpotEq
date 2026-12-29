@@ -1,15 +1,15 @@
 {
- "versao": "1.7.0",
+ "versao": "1.7.1",
  "electron": "45.8.2",
  "novidades": [
-  "Ligação das ondas no desenho de bolhas: a onda da frente segue lisa e as de trás viram bolhas, até contornar a barra",
-  "Montanha, barras e fios não se ligam mais: cada onda fica no seu lugar",
-  "Água mais lisa: a onda não dá mais pulinhos em volta da barra",
-  "Formato escada: a onda contorna por fora, sem se dobrar"
+  "Fechar o Player 2 não fecha mais o que você abriu por ele: Spotify, Discord e as outras telas ficam na tela, no mesmo lugar",
+  "Abrir uma tela pelo atalho de teclado não traz mais a barra junto",
+  "Clicando com o direito na barra, dá para fechar só ela ou ela e as telas",
+  "Tracinho do ícone aberto menor"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1360259,
-  "sha256": "64bb29ede6d96823df898c439a135557c7b7d2c8fda21d9e9161cf7f34642ea6"
+  "tamanho": 1360848,
+  "sha256": "b7ca5bfcc71c33cd2258a888ef65025c1b5743a0be00388379d6f255d3d52e70"
  }
 }
