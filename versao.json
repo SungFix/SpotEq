@@ -1,17 +1,12 @@
 {
- "versao": "1.8.0",
+ "versao": "1.8.1",
  "electron": "45.8.2",
  "novidades": [
-  "Receitas: fixe uma na tela, veja o total de todas e separe por jogo",
-  "Teclado numérico: um toque faz uma coisa, segurar faz outra",
-  "Avisa quando você fala com o mic mudo",
-  "Desfazer no Personalizar, com Ctrl + Z",
-  "Guarde tudo em um arquivo, em Ajustes",
-  "Nome comprido corre em vez de cortar, e a extensão passa a se atualizar sozinha"
+  "Equalizador sem a fileira de sons prontos: ficou só com as colunas, mais baixo e mais limpo"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 1842760,
-  "sha256": "3d4b3363c9cbe90a8fedb0d16afd9972d184d3ce5047f91fae6ad4e755936e3c"
+  "tamanho": 1840628,
+  "sha256": "7423632cd782f4069c7ead38724a8ebb6b87fd8d92168b8cbb3295b551f3bcd4"
  }
 }
