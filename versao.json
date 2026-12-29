@@ -1,16 +1,17 @@
 {
- "versao": "1.14.0",
+ "versao": "1.15.0",
  "electron": "45.8.2",
  "novidades": [
-  "Receitas: colar pronta, ler da tela, fazer várias vezes, deixar no topo e trocar por código",
-  "Textos prontos em uma tecla",
-  "A lupa acha o que é seu e abre a wiki no site flutuante",
-  "Contagem para uma data e lembrete para quando o jogo fechar",
-  "Uma tecla esconde tudo do VoZz"
+  "Listas do jogo, para ir marcando",
+  "Cópia de segurança toda semana, em Ajustes",
+  "Volume da call inteira em uma tecla",
+  "Começar uma música sempre do ponto que você escolher",
+  "Pelo celular: escrever no PC e ver o último print",
+  "Aviso quando o disco estiver quase cheio"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6556446,
-  "sha256": "8b56b827bba34b04ef6aa844e0c2ad91e863355ddc8477a12e93c4abbdb6e74a"
+  "tamanho": 6575807,
+  "sha256": "717b8899f957137948dcdedb932226d61887f173edb1d5f7ac4c78dcb7e16b1d"
  }
 }
