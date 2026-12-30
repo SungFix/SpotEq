@@ -1,14 +1,14 @@
 {
- "versao": "1.18.0",
+ "versao": "1.19.0",
  "electron": "45.8.2",
  "novidades": [
-  "Clicar na barra, na roda e nas telinhas não tira mais o teclado do jogo",
-  "Volume pela tecla: um toque muda pouquinho, segurar vai aos poucos até soltar",
-  "A Lupa voltou a abrir pela roda de atalhos"
+  "Telas em peças soltas, com um desenho próprio para cada uma quando está vazia",
+  "Personalizar uma tela de cada vez: formato, fundo, foto, destaque, transparência, tamanho, cantos e o que aparece",
+  "Usar o visual de uma tela em outras e voltar como era"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6655871,
-  "sha256": "9f30bec5302d28ee0228b6a8e92ba927eae720ca6d239563c7704291e9fa84bc"
+  "tamanho": 6710366,
+  "sha256": "c80dae429580d51d8a423fc3016712c46b1ce1cfd98bbe7fcc146839e61ad4c5"
  }
 }
