@@ -1,14 +1,14 @@
 {
- "versao": "1.19.0",
+ "versao": "1.19.1",
  "electron": "45.8.2",
  "novidades": [
-  "Telas em peças soltas, com um desenho próprio para cada uma quando está vazia",
-  "Personalizar uma tela de cada vez: formato, fundo, foto, destaque, transparência, tamanho, cantos e o que aparece",
-  "Usar o visual de uma tela em outras e voltar como era"
+  "Sons na cor do seu tema: a tecla só acende quando o som toca",
+  "A borda do tema ficou fina e discreta nas peças soltas, em todas as telas",
+  "O botão de fechar acompanha os cantos do tema"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6710366,
-  "sha256": "c80dae429580d51d8a423fc3016712c46b1ce1cfd98bbe7fcc146839e61ad4c5"
+  "tamanho": 6711223,
+  "sha256": "99b64baf85eea7946abbf4eb9d23cfc828548e5901afc5989879d9a00be9998e"
  }
 }
