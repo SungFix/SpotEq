@@ -1,12 +1,13 @@
 {
- "versao": "1.15.1",
+ "versao": "1.15.2",
  "electron": "45.8.2",
  "novidades": [
+  "Imagem fixa: com zoom, segure o botão esquerdo e mova para passear pela imagem",
   "Imagem fixa: a rodinha do mouse dá zoom no lugar para onde você aponta"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6601493,
-  "sha256": "1827e4078075108439dd02b73a90af450ae7b06eccfde48f223dcc0a3fe0d15d"
+  "tamanho": 6605880,
+  "sha256": "1e6af9dbdf7428aebadad2e9110e26e0928adb3f94a55d914ffcb88b774ec8ab"
  }
 }
