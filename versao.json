@@ -1,14 +1,14 @@
 {
- "versao": "1.16.0",
+ "versao": "1.17.0",
  "electron": "45.8.2",
  "novidades": [
+  "Roda de atalhos: todas as opções em uma meia-lua, com uma barra pequena para usar no jogo. Ctrl + Alt + R abre e fecha",
   "Imagem fixa: o botão direito abre o Editar, com caneta, marca-texto e borracha",
-  "Imagem fixa: com zoom, segure o botão esquerdo e mova para passear pela imagem",
-  "Imagem fixa: a rodinha do mouse dá zoom no lugar para onde você aponta"
+  "Imagem fixa: rodinha dá zoom e segurar o botão esquerdo passeia pela imagem"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6624276,
-  "sha256": "acd02ebab1c82316f9f4d20a9ed5160dafbc2426b1764b03deb6ac4f7394c4fb"
+  "tamanho": 6645023,
+  "sha256": "6648ab17a6eadcdfb54b7a21fbf5caa825ec722033f4378a9b085e212949409b"
  }
 }
