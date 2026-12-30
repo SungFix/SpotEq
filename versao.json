@@ -1,14 +1,14 @@
 {
- "versao": "1.17.0",
+ "versao": "1.17.1",
  "electron": "45.8.2",
  "novidades": [
-  "Roda de atalhos: todas as opções em uma meia-lua, com uma barra pequena para usar no jogo. Ctrl + Alt + R abre e fecha",
-  "Imagem fixa: o botão direito abre o Editar, com caneta, marca-texto e borracha",
-  "Imagem fixa: rodinha dá zoom e segurar o botão esquerdo passeia pela imagem"
+  "Botão direito na imagem fixa: Mover, Ver inteira, Copiar com os riscos e Fechar",
+  "Copiar e colar imagens voltou a funcionar no print e nos Copiados",
+  "Roda de atalhos: Ctrl + Alt + R abre e fecha"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6645023,
-  "sha256": "6648ab17a6eadcdfb54b7a21fbf5caa825ec722033f4378a9b085e212949409b"
+  "tamanho": 6648578,
+  "sha256": "15e1a5ec16fa94591956ba32bf68c024d218d10b131ba29c7de3d85eb49d1cb6"
  }
 }
