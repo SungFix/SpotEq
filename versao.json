@@ -1,14 +1,14 @@
 {
- "versao": "1.17.1",
+ "versao": "1.17.2",
  "electron": "45.8.2",
  "novidades": [
+  "Letra: clicar não muda mais a música, segurar e mover arrasta a janela",
   "Botão direito na imagem fixa: Mover, Ver inteira, Copiar com os riscos e Fechar",
-  "Copiar e colar imagens voltou a funcionar no print e nos Copiados",
-  "Roda de atalhos: Ctrl + Alt + R abre e fecha"
+  "Copiar e colar imagens voltou a funcionar"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6648578,
-  "sha256": "15e1a5ec16fa94591956ba32bf68c024d218d10b131ba29c7de3d85eb49d1cb6"
+  "tamanho": 6648427,
+  "sha256": "1dff7ba4b82159dd01c2795360c0a331c53f98a013e41bce8fde3e4a02cedc80"
  }
 }
