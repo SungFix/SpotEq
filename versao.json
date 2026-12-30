@@ -1,13 +1,14 @@
 {
- "versao": "1.15.2",
+ "versao": "1.16.0",
  "electron": "45.8.2",
  "novidades": [
+  "Imagem fixa: o botão direito abre o Editar, com caneta, marca-texto e borracha",
   "Imagem fixa: com zoom, segure o botão esquerdo e mova para passear pela imagem",
   "Imagem fixa: a rodinha do mouse dá zoom no lugar para onde você aponta"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6605880,
-  "sha256": "1e6af9dbdf7428aebadad2e9110e26e0928adb3f94a55d914ffcb88b774ec8ab"
+  "tamanho": 6624276,
+  "sha256": "acd02ebab1c82316f9f4d20a9ed5160dafbc2426b1764b03deb6ac4f7394c4fb"
  }
 }
