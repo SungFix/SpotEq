@@ -1,17 +1,12 @@
 {
- "versao": "1.15.0",
+ "versao": "1.15.1",
  "electron": "45.8.2",
  "novidades": [
-  "Listas do jogo, para ir marcando",
-  "Cópia de segurança toda semana, em Ajustes",
-  "Volume da call inteira em uma tecla",
-  "Começar uma música sempre do ponto que você escolher",
-  "Pelo celular: escrever no PC e ver o último print",
-  "Aviso quando o disco estiver quase cheio"
+  "Imagem fixa: a rodinha do mouse dá zoom no lugar para onde você aponta"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6575807,
-  "sha256": "717b8899f957137948dcdedb932226d61887f173edb1d5f7ac4c78dcb7e16b1d"
+  "tamanho": 6601493,
+  "sha256": "1827e4078075108439dd02b73a90af450ae7b06eccfde48f223dcc0a3fe0d15d"
  }
 }
