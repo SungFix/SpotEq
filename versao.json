@@ -1,14 +1,14 @@
 {
- "versao": "1.20.0",
+ "versao": "1.21.0",
  "electron": "45.8.2",
  "novidades": [
-  "Letra da música do bot da call: o VoZz lê o que o bot escreve no canal, acha a letra e acompanha pelo som",
-  "Na tela do Discord aparece a música do bot, com um botão Letra",
-  "Se ele errar ou não achar, é só escrever o nome da música"
+  "Hora, ping e FPS juntos em um pedacinho da tela, com segundos se você quiser",
+  "Tela própria no Personalizar: cinco jeitos, o que aparece, tamanho e lugar",
+  "O FPS é o do jogo que está na frente. O Windows pede uma autorização, uma vez só"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6743427,
-  "sha256": "8d687b7a9a37f0c14a3e7af36325f71adb1115bca82a0a53fa1c6b89c9c8782d"
+  "tamanho": 6775725,
+  "sha256": "fc3fdd3f5d7b8c3c184c576e7baef5dca8be2d8fa560b8bcd1ec37cca462fc6a"
  }
 }
