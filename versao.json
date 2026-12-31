@@ -1,14 +1,15 @@
 {
- "versao": "1.21.0",
+ "versao": "1.21.1",
  "electron": "45.8.2",
  "novidades": [
-  "Hora, ping e FPS juntos em um pedacinho da tela, com segundos se você quiser",
-  "Tela própria no Personalizar: cinco jeitos, o que aparece, tamanho e lugar",
-  "O FPS é o do jogo que está na frente. O Windows pede uma autorização, uma vez só"
+  "Passei por todas as telas e corrigi 20 defeitos",
+  "Temas claros: chaves, letra, calendário e desenhos agora aparecem direito",
+  "Tempo de jogo e Sua semana: as barras não ficam mais por cima dos dias",
+  "A letra solta sai de trás da roda de atalhos"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6775725,
-  "sha256": "fc3fdd3f5d7b8c3c184c576e7baef5dca8be2d8fa560b8bcd1ec37cca462fc6a"
+  "tamanho": 6779401,
+  "sha256": "67ceaefdd4990988b1ef879ebd14e174c2ccb75b28f1fce5ab4ca26754c239a8"
  }
 }
