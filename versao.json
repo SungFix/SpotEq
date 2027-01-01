@@ -1,14 +1,14 @@
 {
- "versao": "1.23.0",
+ "versao": "1.23.1",
  "electron": "45.8.2",
  "novidades": [
   "Hora, ping e FPS com visual novo: três desenhos que seguem o seu tema",
   "O FPS aparece sempre, mesmo fora dos jogos",
-  "Os risquinhos acendem conforme o FPS"
+  "Atualizar não falha mais quando sai outra versão logo em seguida"
  ],
  "app": {
-  "arquivo": "vozz-app.asar",
-  "tamanho": 6806987,
-  "sha256": "31d83b82c58ac8b87de07809b9d2e068f0ef094448f9dc8e292812855e1f81bf"
+  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/9c32d9fba10775685dcfdf4869a4521138f1ace1/vozz-1.23.1.asar",
+  "tamanho": 6807859,
+  "sha256": "868cfd2216305e5de1832826cc99b187891907602d5f2b957a7acc01e332e294"
  }
 }
