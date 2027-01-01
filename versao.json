@@ -1,14 +1,13 @@
 {
- "versao": "1.23.1",
+ "versao": "1.24.0",
  "electron": "45.8.2",
  "novidades": [
-  "Hora, ping e FPS com visual novo: três desenhos que seguem o seu tema",
-  "O FPS aparece sempre, mesmo fora dos jogos",
-  "Atualizar não falha mais quando sai outra versão logo em seguida"
+  "Hora, ping e FPS: escolha a opacidade do fundo, até ficar sem fundo",
+  "Uma tecla do numérico para ligar e desligar, escolhida ali mesmo"
  ],
  "app": {
-  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/9c32d9fba10775685dcfdf4869a4521138f1ace1/vozz-1.23.1.asar",
-  "tamanho": 6807859,
-  "sha256": "868cfd2216305e5de1832826cc99b187891907602d5f2b957a7acc01e332e294"
+  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/6b1f09ce377956ce7677c21039dd374a67a3b72d/vozz-1.24.0.asar",
+  "tamanho": 6811274,
+  "sha256": "571922061f16049a8aa026e1af2f0afed7d45534e0f1d8cb29a5cf7a9f96518b"
  }
 }
