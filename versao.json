@@ -1,15 +1,14 @@
 {
- "versao": "1.21.1",
+ "versao": "1.22.0",
  "electron": "45.8.2",
  "novidades": [
-  "Passei por todas as telas e corrigi 20 defeitos",
-  "Temas claros: chaves, letra, calendário e desenhos agora aparecem direito",
-  "Tempo de jogo e Sua semana: as barras não ficam mais por cima dos dias",
-  "A letra solta sai de trás da roda de atalhos"
+  "Spotify e Discord: uma aba só. Se já existir uma aberta, o VoZz usa ela em vez de abrir outra",
+  "Fotos e nomes da call aparecem mesmo com outro servidor na tela ou com o Discord em segundo plano",
+  "Extensão 17.1.0: entra sozinha se você já escolheu a pasta dela"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6779401,
-  "sha256": "67ceaefdd4990988b1ef879ebd14e174c2ccb75b28f1fce5ab4ca26754c239a8"
+  "tamanho": 6792073,
+  "sha256": "9698f1affde593258c267707b27bf9823919b8ea85329fab433fc16936c21ada"
  }
 }
