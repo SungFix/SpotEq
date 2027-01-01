@@ -1,14 +1,14 @@
 {
- "versao": "1.22.0",
+ "versao": "1.23.0",
  "electron": "45.8.2",
  "novidades": [
-  "Spotify e Discord: uma aba só. Se já existir uma aberta, o VoZz usa ela em vez de abrir outra",
-  "Fotos e nomes da call aparecem mesmo com outro servidor na tela ou com o Discord em segundo plano",
-  "Extensão 17.1.0: entra sozinha se você já escolheu a pasta dela"
+  "Hora, ping e FPS com visual novo: três desenhos que seguem o seu tema",
+  "O FPS aparece sempre, mesmo fora dos jogos",
+  "Os risquinhos acendem conforme o FPS"
  ],
  "app": {
   "arquivo": "vozz-app.asar",
-  "tamanho": 6792073,
-  "sha256": "9698f1affde593258c267707b27bf9823919b8ea85329fab433fc16936c21ada"
+  "tamanho": 6806987,
+  "sha256": "31d83b82c58ac8b87de07809b9d2e068f0ef094448f9dc8e292812855e1f81bf"
  }
 }
