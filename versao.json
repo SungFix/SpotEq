@@ -1,13 +1,14 @@
 {
- "versao": "1.24.0",
+ "versao": "1.24.1",
  "electron": "45.8.2",
  "novidades": [
-  "Hora, ping e FPS: escolha a opacidade do fundo, até ficar sem fundo",
-  "Uma tecla do numérico para ligar e desligar, escolhida ali mesmo"
+  "Depois de Mudar de lugar, o Personalizar abre no primeiro clique",
+  "Se o Personalizar congelar, ele volta sozinho em poucos segundos",
+  "Prévia de Hora, ping e FPS em Extras, nomes compridos e letras dos temas claros arrumados"
  ],
  "app": {
-  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/6b1f09ce377956ce7677c21039dd374a67a3b72d/vozz-1.24.0.asar",
-  "tamanho": 6811274,
-  "sha256": "571922061f16049a8aa026e1af2f0afed7d45534e0f1d8cb29a5cf7a9f96518b"
+  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/8a870ecac830635df8e964a3e3304453fed145c3/vozz-1.24.1.asar",
+  "tamanho": 6813078,
+  "sha256": "15114024283af4675a3a8dcdc05423e03ec03b820a6ae4205e2e6946d051e0be"
  }
 }
