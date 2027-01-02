@@ -1,5 +1,5 @@
 {
- "versao": "1.24.1",
+ "versao": "1.24.2",
  "electron": "45.8.2",
  "novidades": [
   "Depois de Mudar de lugar, o Personalizar abre no primeiro clique",
@@ -7,8 +7,8 @@
   "Prévia de Hora, ping e FPS em Extras, nomes compridos e letras dos temas claros arrumados"
  ],
  "app": {
-  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/8a870ecac830635df8e964a3e3304453fed145c3/vozz-1.24.1.asar",
-  "tamanho": 6813078,
-  "sha256": "15114024283af4675a3a8dcdc05423e03ec03b820a6ae4205e2e6946d051e0be"
+  "arquivo": "https://raw.githubusercontent.com/SungFix/SpotEq/5a7213acaaf8c1654d16521992c86fa191e6862c/vozz-1.24.2.asar",
+  "tamanho": 6813502,
+  "sha256": "7f3b3cb6694b169d1e88e03bce2e2e91bc623e751400030995b6a394a4e47c21"
  }
 }
